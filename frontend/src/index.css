@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  This file now correctly sets up Tailwind CSS without forcing a
+  non-scrollable, single-screen layout. The background and other
+  specific styles are handled inside the App.js component.
+*/
+::-webkit-scrollbar {
+  width: 8px;
+  display: none;
+}
